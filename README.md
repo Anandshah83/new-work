@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Customer Feedback Analysis System
 
 A comprehensive AI-powered system for analyzing customer feedback, sentiment classification, text summarization, and predictive insights.
@@ -141,3 +142,6 @@ visualizations/
 ## License
 
 MIT License
+=======
+# new-work
+>>>>>>> 4140826e51d2bd4bddf02e37d210da875002b5ea
